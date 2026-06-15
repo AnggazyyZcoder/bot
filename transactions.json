@@ -1,0 +1,100 @@
+[
+  {
+    "trxId": "WA_6972000081_1781501911626",
+    "userId": 6972000081,
+    "username": "karsssnos51111",
+    "plan": "𝟭𝟬 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 10,
+    "amount": 3500,
+    "status": "completed",
+    "completedAt": 1781501949551
+  },
+  {
+    "trxId": "WA_7604210895_1781465003461",
+    "userId": 7604210895,
+    "username": "mhamdridoo",
+    "plan": "𝟭𝟱 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 15,
+    "amount": 5000,
+    "status": "completed",
+    "completedAt": 1781465045868,
+    "expireAt": 1784057045862
+  },
+  {
+    "trxId": "WA_700630453_1781464500061",
+    "userId": 700630453,
+    "username": "xnanc",
+    "plan": "𝟭𝟱 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 15,
+    "amount": 5000,
+    "status": "completed",
+    "completedAt": 1781464562165,
+    "expireAt": 1784056562159
+  },
+  {
+    "trxId": "WA_6745493823_1781463659238",
+    "userId": 6745493823,
+    "username": "son7144",
+    "plan": "𝟯𝟬 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 30,
+    "amount": 15000,
+    "status": "completed",
+    "completedAt": 1781463696330,
+    "expireAt": 1784055696315
+  },
+  {
+    "trxId": "WA_8843330894_1781460965430",
+    "userId": 8843330894,
+    "username": "sprdoy",
+    "plan": "𝟭𝟱 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 15,
+    "amount": 5000,
+    "status": "completed",
+    "completedAt": 1781461025771,
+    "expireAt": 1784053025761
+  },
+  {
+    "trxId": "WA_8223795738_1781460861444",
+    "userId": 8223795738,
+    "username": "Az",
+    "plan": "𝟭𝟬 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 10,
+    "amount": 3500,
+    "status": "completed",
+    "completedAt": 1781460899371,
+    "expireAt": 1784052899369
+  },
+  {
+    "trxId": "WA_6604795522_1781453945234",
+    "userId": 6604795522,
+    "username": "Kecewa9999",
+    "plan": "𝟭𝟬 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 10,
+    "amount": 3500,
+    "status": "completed",
+    "completedAt": 1781454034215,
+    "expireAt": 1784046034205
+  },
+  {
+    "trxId": "WA_975752822_1781451329346",
+    "userId": 975752822,
+    "username": "allintrx",
+    "plan": "𝟭𝟱 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 15,
+    "amount": 5000,
+    "status": "completed",
+    "completedAt": 1781451470901,
+    "expireAt": 1784043470897
+  },
+  {
+    "trxId": "WA_8971171266_1781441574460",
+    "userId": 8971171266,
+    "username": "alta123letsgo",
+    "plan": "𝟭𝟬 𝗟𝗶𝗺𝗶𝘁",
+    "limit": 10,
+    "amount": 3500,
+    "status": "completed",
+    "completedAt": 1781441607913,
+    "expireAt": 1784033607909
+  }
+]

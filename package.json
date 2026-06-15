@@ -1,0 +1,17 @@
+{
+  "name": "smtp-email-system",
+  "version": "1.0.0",
+  "description": "Telegram Bot SMTP Email Request System - Support ALL Country Codes",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "pm2": "^7.0.1",
+    "country-emoji": "^1.5.6",
+    "libphonenumber-js": "^1.10.58",
+    "nodemailer": "^6.9.7",
+    "telegraf": "^4.16.3"
+  }
+}

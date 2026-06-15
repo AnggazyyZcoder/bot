@@ -1,0 +1,262 @@
+{
+  "countries": {
+    "VE": {
+      "code": "VE",
+      "name": "VE",
+      "flag": "🇻🇪",
+      "count": 54
+    },
+    "SA": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "count": 105
+    },
+    "JO": {
+      "code": "JO",
+      "name": "JO",
+      "flag": "🇯🇴",
+      "count": 8
+    },
+    "ID": {
+      "code": "ID",
+      "name": "Indonesia",
+      "flag": "🇮🇩",
+      "count": 376
+    },
+    "RU": {
+      "code": "RU",
+      "name": "Russia",
+      "flag": "🇷🇺",
+      "count": 100
+    },
+    "PH": {
+      "code": "PH",
+      "name": "Philippines",
+      "flag": "🇵🇭",
+      "count": 2
+    },
+    "CF": {
+      "code": "CF",
+      "name": "Central African Republic",
+      "flag": "🇨🇫",
+      "count": 21
+    },
+    "MG": {
+      "code": "MG",
+      "name": "MG",
+      "flag": "🇲🇬",
+      "count": 25
+    },
+    "CM": {
+      "code": "CM",
+      "name": "CM",
+      "flag": "🇨🇲",
+      "count": 14
+    },
+    "ZM": {
+      "code": "ZM",
+      "name": "ZM",
+      "flag": "🇿🇲",
+      "count": 40
+    },
+    "IQ": {
+      "code": "IQ",
+      "name": "IQ",
+      "flag": "🇮🇶",
+      "count": 32
+    },
+    "MZ": {
+      "code": "MZ",
+      "name": "MZ",
+      "flag": "🇲🇿",
+      "count": 24
+    },
+    "LY": {
+      "code": "LY",
+      "name": "LY",
+      "flag": "🇱🇾",
+      "count": 1
+    },
+    "YE": {
+      "code": "YE",
+      "name": "YE",
+      "flag": "🇾🇪",
+      "count": 2
+    },
+    "TN": {
+      "code": "TN",
+      "name": "TN",
+      "flag": "🇹🇳",
+      "count": 11
+    },
+    "SD": {
+      "code": "SD",
+      "name": "SD",
+      "flag": "🇸🇩",
+      "count": 18
+    },
+    "AF": {
+      "code": "AF",
+      "name": "AF",
+      "flag": "🇦🇫",
+      "count": 3
+    },
+    "KG": {
+      "code": "KG",
+      "name": "KG",
+      "flag": "🇰🇬",
+      "count": 18
+    },
+    "UA": {
+      "code": "UA",
+      "name": "Ukraine",
+      "flag": "🇺🇦",
+      "count": 2
+    },
+    "MA": {
+      "code": "MA",
+      "name": "MA",
+      "flag": "🇲🇦",
+      "count": 6
+    },
+    "UZ": {
+      "code": "UZ",
+      "name": "UZ",
+      "flag": "🇺🇿",
+      "count": 1
+    },
+    "HT": {
+      "code": "HT",
+      "name": "HT",
+      "flag": "🇭🇹",
+      "count": 51
+    },
+    "CI": {
+      "code": "CI",
+      "name": "CI",
+      "flag": "🇨🇮",
+      "count": 1
+    },
+    "TL": {
+      "code": "TL",
+      "name": "TL",
+      "flag": "🇹🇱",
+      "count": 17
+    },
+    "TG": {
+      "code": "TG",
+      "name": "TG",
+      "flag": "🇹🇬",
+      "count": 4
+    },
+    "SN": {
+      "code": "SN",
+      "name": "SN",
+      "flag": "🇸🇳",
+      "count": 1
+    },
+    "EC": {
+      "code": "EC",
+      "name": "EC",
+      "flag": "🇪🇨",
+      "count": 17
+    },
+    "BJ": {
+      "code": "BJ",
+      "name": "BJ",
+      "flag": "🇧🇯",
+      "count": 1
+    },
+    "KZ": {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "flag": "🇰🇿",
+      "count": 1
+    },
+    "GH": {
+      "code": "GH",
+      "name": "GH",
+      "flag": "🇬🇭",
+      "count": 5
+    },
+    "MY": {
+      "code": "MY",
+      "name": "Malaysia",
+      "flag": "🇲🇾",
+      "count": 1
+    },
+    "IR": {
+      "code": "IR",
+      "name": "IR",
+      "flag": "🇮🇷",
+      "count": 1
+    },
+    "NG": {
+      "code": "NG",
+      "name": "Nigeria",
+      "flag": "🇳🇬",
+      "count": 16
+    },
+    "PK": {
+      "code": "PK",
+      "name": "Pakistan",
+      "flag": "🇵🇰",
+      "count": 9
+    },
+    "TZ": {
+      "code": "TZ",
+      "name": "TZ",
+      "flag": "🇹🇿",
+      "count": 20
+    },
+    "VN": {
+      "code": "VN",
+      "name": "Vietnam",
+      "flag": "🇻🇳",
+      "count": 1
+    },
+    "IL": {
+      "code": "IL",
+      "name": "Israel",
+      "flag": "🇮🇱",
+      "count": 3
+    },
+    "TJ": {
+      "code": "TJ",
+      "name": "TJ",
+      "flag": "🇹🇯",
+      "count": 3
+    },
+    "BY": {
+      "code": "BY",
+      "name": "Belarus",
+      "flag": "🇧🇾",
+      "count": 1
+    },
+    "CO": {
+      "code": "CO",
+      "name": "CO",
+      "flag": "🇨🇴",
+      "count": 1
+    },
+    "GA": {
+      "code": "GA",
+      "name": "GA",
+      "flag": "🇬🇦",
+      "count": 1
+    },
+    "DE": {
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "count": 3
+    },
+    "PL": {
+      "code": "PL",
+      "name": "Poland",
+      "flag": "🇵🇱",
+      "count": 2
+    }
+  }
+}
